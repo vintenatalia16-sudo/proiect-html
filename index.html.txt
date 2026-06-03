@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Adoptă un cățel</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="header">
+    <h1>🐶 Adoptă un cățel</h1>
+
+    <nav>
+        <a href="#">Acasă</a>
+        <a href="#">Căței</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <!-- DARK / LIGHT MODE (fără JS) -->
+    <label class="toggle">
+        <input type="checkbox">
+        <span>Schimbă tema</span>
+    </label>
+</header>
+
+<section class="hero">
+    <h2>Găsește-ți prietenul perfect</h2>
+    <p>Adoptă, nu cumpăra ❤️</p>
+</section>
+
+<section class="grid">
+
+    <div class="card">
+        <img src="https://placedog.net/400/300?id=1">
+        <h3>Ikrom</h3>
+        <button>Adoptă</button>
+    </div>
+
+    <div class="card">
+        <img src="https://placedog.net/400/300?id=2">
+        <h3>Baloc</h3>
+        <button>Adoptă</button>
+    </div>
+
+    <div class="card">
+        <img src="https://placedog.net/400/300?id=3">
+        <h3>Ziona</h3>
+        <button>Adoptă</button>
+    </div>
+
+    <div class="card">
+        <img src="https://placedog.net/400/300?id=4">
+        <h3>Leo</h3>
+        <button>Adoptă</button>
+    </div>
+
+</section>
+
+<section class="contact">
+    <h2>Contact</h2>
+    <input type="text" placeholder="Nume">
+    <input type="email" placeholder="Email">
+    <button>Trimite</button>
+</section>
+
+<footer>
+    © 2025 Adoptă un cățel
+</footer>
+
+</body>
+</html>
